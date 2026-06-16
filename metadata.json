@@ -1,0 +1,6 @@
+{
+  "name": "Samsung UX Conversion Showcase",
+  "description": "An interactive conversion-optimized commerce and enterprise portal based on Samsung's digital customer journey mapping, upgrade paths, and live CRO and A/B analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
